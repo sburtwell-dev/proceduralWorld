@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Procedural Exploration Game</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    canvas {
+      image-rendering: pixelated;
+      border: 1px solid #333;
+    }
+    #debug-panel {
+      position: fixed;
+      top: 8px;
+      left: 8px;
+      color: #0f0;
+      font-family: monospace;
+      font-size: 12px;
+      background: rgba(0,0,0,0.7);
+      padding: 6px 10px;
+      pointer-events: none;
+      z-index: 10;
+      white-space: pre;
+    }
+    #controls-panel {
+      position: fixed;
+      bottom: 8px;
+      left: 8px;
+      color: #aaa;
+      font-family: monospace;
+      font-size: 11px;
+      background: rgba(0,0,0,0.7);
+      padding: 6px 10px;
+      pointer-events: none;
+      z-index: 10;
+      white-space: pre;
+    }
+  </style>
+</head>
+<body>
+  <div id="debug-panel"></div>
+  <div id="controls-panel">Arrow Keys: Move | Walk into door to enter/exit | F1: Toggle debug | F5: Save | F9: Load</div>
+  <canvas id="game-canvas"></canvas>
+</body>
+</html>
